@@ -20,7 +20,11 @@ For espMH, update your configuration as follows:
 
 #### Enable MQTT discovery
 
-For this to work, [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) must be enabled.  In your HomeAssistant `configuration.yaml`, this would look like:
+For this to work, [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) must be enabled.
+
+This is enabled by default in newer versions of HomeAssistant.
+
+For older verisons, you may need to enable it manually. In your HomeAssistant `configuration.yaml`, this would look like:
 
 ```yaml
 mqtt:
