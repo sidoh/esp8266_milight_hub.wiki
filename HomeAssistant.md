@@ -12,7 +12,7 @@ For espMH, update your configuration as follows:
 1. `mqtt_server` - your MQTT broker. can be an IP or hostname. Specify the port here (e.g., `mymqttserver.com:1234`) if it's not the default (1883).
 1. `mqtt_username` / `mqtt_password` - if you have auth enabled on your MQTT server.
 1. `mqtt_topic_pattern` - set this to `milight/:device_id/:device_type/:group_id`.
-1. `mqtt_state_topic_pattern` - set this to `milight/states/:device_id/:device_type/:group_id`.
+1. `mqtt_state_topic_pattern` - set this to `milight/state/:device_id/:device_type/:group_id`.
 1. Optionally: set `mqtt_client_status_topic` to `milight/client_status`, and `simple_mqtt_client_status` to `true` (in the UI, set "Client Status Message Mode" to "Simple.")
 1. Make sure you've got the appropriate `group_state_fields` selected.  The default values should work: state, brightness, computed_color, mode, color_temp, bulb_mode.
 
@@ -78,7 +78,7 @@ light:
     # This is the same structure as above, but for the setting
     # mqtt_state_topic_pattern. esp8266_milight_hub sends state updates
     # to this topic.
-    state_topic: milight/states/0x1/rgb_cct/1
+    state_topic: milight/state/0x1/rgb_cct/1
 
     # Use a YAML anchor for common settings so we can just reference
     # them for other lights.
@@ -98,7 +98,7 @@ light:
   - name: "Milight Lamp #2"
     # Only difference here is we're using the group ID "2" instead of "1".
     command_topic: milight/0x1/rgb_cct/2
-    state_topic: milight/states/0x1/rgb_cct/2
+    state_topic: milight/state/0x1/rgb_cct/2
 
     # Reference YAML anchor defined above.
     <<: *MILIGHT_PARAMS
@@ -106,7 +106,7 @@ light:
   - name: "Milight RGBW Bulbs"
     # Note here that we're using the "rgbw" bulb type instead of "rgb_cct".
     command_topic: milight/0x1/rgbw/1
-    state_topic: milight/states/0x1/rgbw/1
+    state_topic: milight/state/0x1/rgbw/1
     <<: *MILIGHT_PARAMS
 ```
 
