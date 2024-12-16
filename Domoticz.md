@@ -17,7 +17,7 @@ setup > hardware > scroll down in Type and select: ESP8266 Milight Hub
 * Fill in all the info that is asked
 * For MQTT settings, enter
   * mqtt_topic_pattern: `milight/:device_id/:device_type/:group_id`
-  * mqtt_state_topic_pattern: `milight/states/:hex_device_id/:device_type/:group_id`
+  * mqtt_state_topic_pattern: `milight/state/:hex_device_id/:device_type/:group_id`
   * mqtt_update_topic_pattern: `milight/updates/:hex_device_id/:device_type/:group_id`
 * Hit Add
 
@@ -25,7 +25,7 @@ setup > hardware > scroll down in Type and select: ESP8266 Milight Hub
 
 * Go to your Milight Hub then Settings > MQTT.  Enter these settings to match the ones above:
   * MQTT topic pattern: `milight/:device_id/:device_type/:group_id`
-  * MQTT state topic pattern: `milight/states/:hex_device_id/:device_type/:group_id`
+  * MQTT state topic pattern: `milight/state/:hex_device_id/:device_type/:group_id`
   * MQTT update Pattern: `milight/updates/:hex_device_id/:device_type/:group_id`
 * Hit Submit
 
